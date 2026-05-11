@@ -272,7 +272,7 @@ npm start
 
 ## 👨‍💻 Developer
 
-**Suksham Dafure** — Roll No: C-25
+**Ajinkya Ghuge** — Roll No: C-42
 
 ---
 
